@@ -1,0 +1,297 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.header-logo {
+  width: auto;
+  height: 20px;
+  margin-left: 35px;
+  justify-content: center;
+}
+
+.header-logo-sp {
+  display: none;
+  width: auto;
+  height: 16px;
+}
+
+li {
+  list-style: none;
+  text-align: center;
+  font-size: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: #333;
+}
+
+.site-header {
+  position: relative;
+  z-index: 50;
+  background: #fff;
+  box-shadow: 0px 15px 20px 0px rgba(0, 0, 0, 0.05);
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+}
+
+.header-nav ul {
+  display: flex;
+  gap: 45px;
+  margin: 15px 0;
+}
+
+.header-nav ul li a {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.header-nav ul li a span {
+  display: block;
+}
+
+.cta-button {
+  margin-right: 35px;
+  padding: 10px 20px;
+  border-radius: 35px;
+  justify-content: center;
+  text-align: center;
+  font-size: 12px;
+  font-weight: normal;
+  background: #F79213;
+  color: #fff;
+}
+
+.cta-button:hover {
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.hamburger-menu {
+  display: none;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 24px;
+  height: 25px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  margin-right: 36px;
+}
+
+.bar {
+  width: 100%;
+  height: 2px;
+  background-color: #A2A2A4;
+  transition: all 0.3s linear;
+  border-radius: 5px;
+}
+
+.hero-image-area {
+  position: relative;
+}
+
+.upperleft-triangle {
+  position: absolute;
+  top: -240px;
+  left: 0;
+  width: 300px;
+  height: 300px;
+}
+
+.lowerright-triangle {
+  position: absolute;
+  top: 105px;
+  right: 0;
+}
+
+.oval {
+  position: absolute;
+  top: -134px;
+  left: -72px;
+}
+
+.main-img {
+  position: absolute;
+  top: -292px;
+  right: 0;
+  width: 775px;
+  height: auto;
+}
+
+.hero-content {
+  max-width: 1040px;
+  margin-top: 220px;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+}
+
+.hero-title {
+  color: #333;
+  font-size: 42px;
+}
+
+.hero-button {
+  padding: 25px 135px;
+  border-radius: 35px;
+  color: #fff;
+  background-color: #F79213;
+}
+
+.hero-button:hover {
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
+.hero-caption {
+  margin-top: 38px;
+  font-size: 11px;
+  color: #3E3E3E;
+}
+
+.hero-badge {
+  position: absolute;
+  top: -105px;
+  left: 430px;
+}
+
+@media (max-width: 1080px) {
+  .header-container {
+    padding: 22px 0;
+  }
+
+  .header-nav ul {
+    display: none;
+  }
+
+  .hamburger-menu {
+    display: flex;
+  }
+}
+
+@media (max-width: 767px) {
+  .site-header{
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: #fff;
+    box-shadow: 0 12px 20px rgba(0,0,0,.06);
+  }
+
+  .header-container {
+    margin: 0 16px;
+  }
+
+  .header-logo {
+    display: none;
+  }
+
+  .header-logo-sp {
+    display: block;
+  }
+
+  .hamburger-menu {
+    margin: 0;
+  }
+
+  .upperleft-triangle {
+    top: -225px;
+  }
+
+  .lowerright-triangle {
+    display: none;
+  }
+
+  .oval {
+    top: -135px;
+    left: 70px;
+    width: 52%;
+  }
+
+  .main-img {
+    top: -190px;
+    right: -50px;
+    width: 80%;
+    height: auto;
+  }
+
+  .hero-content {
+    padding: 310px 16px 0;
+  }
+
+  .hero-title {
+    font-size: 22px;
+    margin-bottom: 40px;
+  }
+
+  .hero-button {
+    white-space: nowrap;
+  }
+
+  .hero-button:hover {
+    opacity: 1;
+  }
+
+  .hero-badge {
+    top: 308px;
+    left: 240px;
+    width: 102px;
+    height: 102px;
+  }
+}
+
+@media (max-width: 414px) {
+  .header-container {
+    padding: 15px 0;
+  }
+
+  .hamburger-menu {
+    width: 18px;
+    height: 18px;
+  }
+
+  .upperleft-triangle {
+    top: -340px;
+  }
+
+  .oval {
+    top: -150px;
+    left: 38px;
+    width: 220px;
+  }
+
+  .main-img {
+    top: -180px;
+    right: -15px;
+    width: 325px;
+    height: auto;
+  }
+
+  .hero-button {
+    padding: 24px 87px;
+  }
+
+  .hero-content {
+    padding: 80px 16px 0;
+  }
+
+  .hero-badge {
+    top: 75px;
+    left: 245px;
+  }
+}
